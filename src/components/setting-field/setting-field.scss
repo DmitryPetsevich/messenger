@@ -1,0 +1,7 @@
+@use "styles/variables" as *;
+
+.setting-field {
+  display: flex;
+  padding: 8px 0px;
+  border-bottom: 1px solid $color-light-gray;
+}

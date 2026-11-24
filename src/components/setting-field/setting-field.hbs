@@ -1,0 +1,11 @@
+<div class="setting-field">
+  <label class="setting-field__label" for="{{id}}">{{label}}</label>
+  <input 
+    class="setting-field__input{{#if disabled}} setting-field_disabled{{/if}}" 
+    id="{{id}}"
+    name="{{name}}"
+    type="{{#if type}}{{type}}{{else}}text{{/if}}"
+    {{#if value}}value="{{value}}"{{/if}}
+    {{#if disabled}}disabled{{/if}}
+  />
+</div>
