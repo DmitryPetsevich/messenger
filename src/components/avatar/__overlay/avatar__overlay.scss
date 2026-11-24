@@ -1,0 +1,18 @@
+@use "styles/mixins" as *;
+
+.avatar__overlay {
+  @include flex-center;
+  position: absolute;
+  inset: 0;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+
+  &:hover {
+    opacity: 1;
+  }
+}
