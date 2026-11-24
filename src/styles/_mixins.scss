@@ -1,6 +1,9 @@
-@mixin flex-center($display: flex, $direction: row) {
+@mixin flex-column($display: flex) {
   display: $display;
-  flex-direction: $direction;
+  flex-direction: column;
+}
+
+@mixin flex-center {
   align-items: center;
   justify-content: center;
 }

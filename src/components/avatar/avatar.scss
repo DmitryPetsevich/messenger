@@ -1,6 +1,7 @@
 @use "styles/mixins" as *;
 
 .avatar {
+  @include flex-column;
   @include flex-center;
   position: relative;
   width: 64px;

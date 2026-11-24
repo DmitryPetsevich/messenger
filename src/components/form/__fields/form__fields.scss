@@ -1,6 +1,7 @@
+@use "styles/mixins" as *;
+
 .form__fields {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 1rem;
   margin: 0 0 2rem;
 }

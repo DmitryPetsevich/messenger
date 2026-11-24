@@ -1,6 +1,7 @@
 @use "styles/mixins" as *;
 
 .avatar__overlay {
+  @include flex-column;
   @include flex-center;
   position: absolute;
   inset: 0;

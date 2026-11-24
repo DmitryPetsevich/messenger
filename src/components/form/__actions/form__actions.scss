@@ -1,6 +1,7 @@
+@use "styles/mixins" as *;
+
 .form__actions {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 4px;
   margin-top: auto;
 }
