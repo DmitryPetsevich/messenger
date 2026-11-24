@@ -1,0 +1,21 @@
+@use "styles/variables" as *;
+
+.text-field__input {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-bottom: 1px solid $color-gray;
+  font-size: 1rem;
+  padding: 6px 0px;
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    border-bottom: 1px solid $color-primary;
+  }
+
+  &::placeholder {
+    font-size: 0.85rem;
+    color: $color-gray;
+  }
+}

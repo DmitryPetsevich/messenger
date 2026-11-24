@@ -1,0 +1,16 @@
+<div class="text-field">
+  {{#if label}}
+    <label class="text-field__label" {{#if id}}for="{{id}}"{{/if}}>{{label}}</label>
+  {{/if}}
+  <input 
+    class="text-field__input"
+    {{#if id}}id="{{id}}"{{/if}}
+    {{#if name}}name="{{name}}"{{/if}}
+    placeholder="{{#if placeholder}}{{placeholder}}{{else}}Ввод{{/if}}"
+    type="{{#if type}}{{type}}{{else}}text{{/if}}"
+    {{#if value}}value="{{value}}"{{/if}}
+  />
+  {{#if error}}
+    <span class="text-field__error">{{error}}</span>
+  {{/if}}
+</div>
