@@ -1,3 +1,5 @@
+@use "styles/variables" as *;
+
 @mixin flex-column($display: flex) {
   display: $display;
   flex-direction: column;
@@ -6,4 +8,32 @@
 @mixin flex-center {
   align-items: center;
   justify-content: center;
+}
+
+@mixin truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@mixin scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: $color-light-gray transparent;
+
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: $color-light-gray;
+    border-radius: 4px;
+
+    &:hover {
+      background-color: $color-gray;
+    }
+  }
 }
