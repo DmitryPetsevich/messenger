@@ -1,0 +1,9 @@
+@use "styles/mixins" as *;
+@use "styles/variables" as *;
+
+.chats__sidebar {
+  @include flex-column;
+  flex-shrink: 0;
+  width: 320px;
+  border-right: 1px solid $color-light-gray;
+}

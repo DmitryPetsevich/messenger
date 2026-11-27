@@ -1,0 +1,7 @@
+@use "styles/mixins" as *;
+
+.chats__chat {
+  @include flex-column;
+  flex-grow: 1;
+  padding: 0 1rem;
+}
