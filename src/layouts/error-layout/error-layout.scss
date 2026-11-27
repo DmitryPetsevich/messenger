@@ -1,0 +1,8 @@
+@use "styles/mixins" as *;
+
+.error-layout {
+  @include flex-column;
+  @include flex-center;
+  height: 100vh;
+  gap: 1rem;
+}
