@@ -8,7 +8,7 @@ const pageData = {
   code: 500,
   message: "Мы уже фиксим",
   action: {
-    href: "/#chats",
+    href: "/chats",
     text: "Назад к чатам",
   },
 };

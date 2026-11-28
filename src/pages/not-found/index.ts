@@ -8,7 +8,7 @@ const pageData = {
   code: 404,
   message: "Не туда попали",
   action: {
-    href: "/#chats",
+    href: "/chats",
     text: "Назад к чатам",
   },
 };

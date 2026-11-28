@@ -59,12 +59,12 @@ const pageData = {
     {
       text: "Изменить данные",
       fullWidth: true,
-      href: "#profile-settings",
+      href: "/profile-settings",
     },
     {
       text: "Изменить пароль",
       fullWidth: true,
-      href: "#profile-password",
+      href: "/profile-password",
     },
   ],
 };

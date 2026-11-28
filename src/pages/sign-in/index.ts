@@ -32,7 +32,7 @@ const pageData = {
       {
         text: "Нет аккаунта?",
         fullWidth: true,
-        href: "#sign-up",
+        href: "/sign-up",
       },
     ],
   },

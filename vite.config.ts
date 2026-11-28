@@ -13,6 +13,9 @@ export default defineConfig({
     open: true,
     port: Number(process.env.PORT) || 8000,
   },
+  preview: {
+    port: Number(process.env.PORT) || 8000,
+  },
   resolve: {
     alias: {
       styles: path.resolve(import.meta.dirname, "src/styles"),

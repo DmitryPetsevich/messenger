@@ -65,7 +65,7 @@ const pageData = {
       {
         text: "Войти",
         fullWidth: true,
-        href: "#sign-in",
+        href: "/sign-in",
       },
     ],
   },
