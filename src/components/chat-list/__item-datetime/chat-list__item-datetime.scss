@@ -1,0 +1,7 @@
+@use "styles/variables" as *;
+
+.chat-list__item-datetime {
+  font-size: 0.75rem;
+  color: $color-gray;
+  flex-shrink: 0;
+}

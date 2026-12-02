@@ -1,0 +1,11 @@
+@use "styles/mixins" as *;
+
+.chat-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  flex-grow: 1;
+  overflow-y: auto;
+
+  @include scrollbar;
+}

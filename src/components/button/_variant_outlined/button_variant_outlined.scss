@@ -1,0 +1,5 @@
+@use "styles/variables" as *;
+
+.button_variant_outlined {
+  border: 1px solid $color-primary;
+}

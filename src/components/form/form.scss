@@ -1,0 +1,12 @@
+@use "styles/mixins" as *;
+
+.form {
+  @include flex-column;
+  padding: 3rem 1.5rem;
+  width: 100%;
+  max-width: 320px;
+  min-height: 40vh;
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+}

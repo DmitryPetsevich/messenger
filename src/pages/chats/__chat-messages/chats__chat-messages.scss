@@ -1,0 +1,6 @@
+@use "styles/variables" as *;
+
+.chats__chat-messages {
+  flex-grow: 1;
+  border-bottom: 1px solid $color-light-gray;
+}

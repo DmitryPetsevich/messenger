@@ -1,0 +1,5 @@
+@use "styles/variables" as *;
+
+.chat-list_item-active {
+  background-color: $color-active;
+}

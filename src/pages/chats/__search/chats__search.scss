@@ -1,0 +1,7 @@
+@use "styles/variables" as *;
+
+.chats__search {
+  padding: 0.75rem;
+  border-bottom: 1px solid $color-light-gray;
+  flex-shrink: 0;
+}

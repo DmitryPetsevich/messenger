@@ -1,0 +1,24 @@
+<main class="chats">
+  <aside class="chats__sidebar">
+    <div class="chats__sidebar-header">
+      {{>button text="Новый чат" variant="contained"}} {{! Впоследствии заменю на компонент icon-button }}
+      {{>button text="Профиль" href="/profile"}}
+    </div>
+    <div class="chats__search">
+      {{>textField placeholder="Поиск" fullWidth=true round=true variant="filled"}}
+    </div>
+    {{>chatList }}
+  </aside>
+  {{#with chat}}
+    <section class="chats__chat">
+      <header class="chats__chat-header">
+        {{>avatar size="small" src=avatar}}
+        <span class="chats__chat-name">{{name}}</span>
+      </header>
+      <div class="chats__chat-messages"></div>
+      <div class="chats__chat-input-area">
+        {{>textField placeholder="Сообщение" fullWidth=true round=true variant="filled"}}
+      </div>
+    </section>
+  {{/with}}
+</main>

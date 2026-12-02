@@ -1,0 +1,18 @@
+<main class="profile-layout">
+  {{#if avatar}}
+    <div class="profile-layout__avatar">{{>avatar avatar}}</div>
+  {{/if}}
+  {{#if title}}<h1 class="profile-layout__title">{{title}}</h1>{{/if}}
+  <form class="profile-layout__settings">
+    <div class="profile-layout__fields">
+    {{#each settings}}
+      {{>settingField }}
+    {{/each}}
+    </div>
+    <div class="profile-layout__actions">
+    {{#each actions}}
+      {{>button }}
+    {{/each}}
+    </div>
+  </form>
+</main>

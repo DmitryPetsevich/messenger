@@ -1,0 +1,7 @@
+@use "styles/mixins" as *;
+
+.profile-layout__actions {
+  @include flex-column;
+  margin-top: 3rem;
+  gap: 4px;
+}

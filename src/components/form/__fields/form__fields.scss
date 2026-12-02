@@ -1,0 +1,7 @@
+@use "styles/mixins" as *;
+
+.form__fields {
+  @include flex-column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
