@@ -12,20 +12,20 @@ const pageData = {
   settings: [
     {
       id: "oldPassword",
-      name: "oldPassword",
+      name: "old_password",
       label: "Старый пароль",
       type: "password",
       value: "123456",
     },
     {
       id: "newPassword",
-      name: "newPassword",
+      name: "new_password",
       label: "Новый пароль",
       type: "password",
     },
     {
       id: "confirmPassword",
-      name: "confirmPassword",
+      name: "confirm_password",
       label: "Повторите новый пароль",
       type: "password",
     },

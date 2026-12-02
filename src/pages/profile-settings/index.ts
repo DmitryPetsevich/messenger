@@ -27,19 +27,19 @@ const pageData = {
     },
     {
       id: "firstName",
-      name: "firstName",
+      name: "first_name",
       label: "Имя",
       value: "Дмитрий",
     },
     {
       id: "secondName",
-      name: "secondName",
+      name: "second_name",
       label: "Фамилия",
       value: "Пецевич",
     },
     {
       id: "displayName",
-      name: "displayName",
+      name: "display_name",
       label: "Имя в чате",
       value: "Дмитрий П.",
     },

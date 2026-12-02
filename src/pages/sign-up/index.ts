@@ -23,13 +23,13 @@ const pageData = {
       },
       {
         id: "firstName",
-        name: "firstName",
+        name: "first_name",
         label: "Имя",
         placeholder: "Введите имя",
       },
       {
         id: "secondName",
-        name: "secondName",
+        name: "second_name",
         label: "Фамилия",
         placeholder: "Введите фамилию",
       },
@@ -48,7 +48,7 @@ const pageData = {
       },
       {
         id: "passwordRepeat",
-        name: "passwordRepeat",
+        name: "password_repeat",
         placeholder: "Введите пароль",
         label: "Пароль (еще раз)",
         type: "password",
