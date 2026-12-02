@@ -1,0 +1,9 @@
+@use "styles/variables" as *;
+
+.chats__sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid $color-light-gray;
+}

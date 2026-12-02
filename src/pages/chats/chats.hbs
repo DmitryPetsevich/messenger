@@ -1,5 +1,9 @@
 <main class="chats">
   <aside class="chats__sidebar">
+    <div class="chats__sidebar-header">
+      {{>button text="Новый чат" variant="contained"}} {{! Впоследствии заменю на компонент icon-button }}
+      {{>button text="Профиль" href="/profile"}}
+    </div>
     <div class="chats__search">
       {{>textField placeholder="Поиск" fullWidth=true round=true variant="filled"}}
     </div>

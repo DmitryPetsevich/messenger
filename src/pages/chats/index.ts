@@ -10,6 +10,7 @@ import "./__chat-input-area/chats__chat-input-area.scss";
 import "./__chat-messages/chats__chat-messages.scss";
 import "./__search/chats__search.scss";
 import "./__sidebar/chats__sidebar.scss";
+import "./__sidebar-header/chats__sidebar-header.scss";
 
 const compile = Handlebars.compile(template);
 
