@@ -1,0 +1,13 @@
+<form class="form">
+  <h1 class="form__title">{{title}}</h1>
+  <div class="form__fields">
+    {{#each fields}}
+      {{> textField}}
+    {{/each}}
+  </div>
+  <div class="form__actions">
+    {{#each actions}}
+      {{> button}}
+    {{/each}}
+  </div>
+</form>

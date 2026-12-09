@@ -1,0 +1,9 @@
+@use "styles/variables" as *;
+
+.setting-field__label {
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  padding-right: 0.5rem;
+  color: $color-black;
+}

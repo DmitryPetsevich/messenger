@@ -1,0 +1,19 @@
+<ul class="chat-list">
+  {{#each chats}}
+    <li class="chat-list__item{{#if active}} chat-list_item-active{{/if}}">
+      <div class="chat-list__item-avatar">
+        {{>avatar size="small" src=avatar }}
+      </div>
+      <div class="chat-list__item-info">
+        <div class="chat-list__item-header">
+          <span class="chat-list__item-name">{{name}}</span>
+          <span class="chat-list__item-datetime">{{datetime}}</span>
+        </div>
+        <div class="chat-list__item-body">
+          <span class="chat-list__item-last-message">{{message}}</span>
+          <span class="chat-list__item-unread-count">{{#if unreadCount}}{{>badge}}{{/if}}</span>
+        </div>
+      </div>
+    </li>
+  {{/each}}
+</ul>

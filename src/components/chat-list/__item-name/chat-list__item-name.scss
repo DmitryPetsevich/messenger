@@ -1,0 +1,9 @@
+@use "styles/mixins" as *;
+@use "styles/variables" as *;
+
+.chat-list__item-name {
+  @include truncate;
+  font-size: 0.85rem;
+  color: $color-black;
+  font-weight: 700;
+}

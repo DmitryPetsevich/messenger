@@ -1,0 +1,11 @@
+<label class="avatar{{#if editable}} avatar_editable{{/if}}{{#if size}} avatar_size-{{size}}{{/if}}">
+  {{#if src}}
+    <img class="avatar__image" src="{{src}}" alt="{{#if alt}}{{alt}}{{else}}Аватар{{/if}}"/>
+  {{else}}
+    <span class="avatar__placeholder"></span>
+  {{/if}}
+  {{#if editable}}
+    <span class="avatar__overlay">Поменять аватар</span>
+    <input class="avatar__input" type="file" name="avatar" accept="image/*" />
+  {{/if}}
+</label>

@@ -1,0 +1,6 @@
+@use "styles/mixins" as *;
+
+.profile-layout__fields {
+  @include flex-column;
+  gap: 8px;
+}

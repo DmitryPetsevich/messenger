@@ -1,0 +1,15 @@
+{{#if href}}
+  <a
+    class="button{{#if fullWidth}} button_full-width{{/if}}{{#if variant}} button_variant_{{variant}}{{/if}}"
+    href={{href}}
+  >
+    <span class="button__text">{{text}}</span>
+  </a>
+{{else}}
+  <button 
+    class="button{{#if fullWidth}} button_full-width{{/if}}{{#if variant}} button_variant_{{variant}}{{/if}}"
+    type="{{#if type}}{{type}}{{else}}button{{/if}}"
+  >
+    <span class="button__text">{{text}}</span>
+  </button>
+{{/if}}

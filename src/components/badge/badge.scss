@@ -1,0 +1,11 @@
+@use "styles/mixins" as *;
+@use "styles/variables" as *;
+
+.badge {
+  @include flex-column($display: inline-flex);
+  @include flex-center;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background-color: $color-primary;
+}

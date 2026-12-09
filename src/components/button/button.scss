@@ -1,0 +1,21 @@
+@use "styles/mixins" as *;
+@use "styles/variables" as *;
+
+.button {
+  @include flex-column($display: inline-flex);
+  @include flex-center;
+  color: $color-primary;
+  box-sizing: border-box;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: white;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: inset 0 0 0 100px rgba(0, 0, 0, 0);
+  transition: box-shadow 0.25s ease;
+
+  &:hover {
+    box-shadow: inset 0 0 0 100px rgba(0, 0, 0, 0.08);
+  }
+}
