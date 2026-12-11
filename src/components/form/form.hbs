@@ -2,12 +2,33 @@
   <h1 class="form__title">{{title}}</h1>
   <div class="form__fields">
     {{#each fields}}
-      {{> textField}}
+      {{{TextField
+        fullWidth=this.fullWidth
+        label=this.label
+        id=this.id
+        name=this.name
+        placeholder=this.placeholder
+        type=this.type
+        value=this.value
+        variant=this.variant
+        round=this.round
+        error=this.error
+        onBlur=this.onBlur
+        onFocus=this.onFocus
+        inline=this.inline
+      }}}
     {{/each}}
   </div>
   <div class="form__actions">
     {{#each actions}}
-      {{> button}}
+      {{{Button
+        text=this.text
+        href=this.href
+        fullWidth=this.fullWidth
+        variant=this.variant
+        type=this.type
+        onClick=this.onClick
+      }}}
     {{/each}}
   </div>
 </form>
