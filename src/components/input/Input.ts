@@ -2,7 +2,8 @@ import Component from "../../core/Component";
 import template from "./input.hbs?raw";
 
 import "./input.scss";
-import "./_variant_filled/input_variant-filled.scss";
+import "./_variant_filled/input_variant_filled.scss";
+import "./_variant_underlined/input_variant_underlined.scss";
 import "./_round/input_round.scss";
 
 export type InputProps = {
@@ -12,7 +13,7 @@ export type InputProps = {
   placeholder?: string;
   value?: string;
   className?: string;
-  variant?: "filled" | "outlined";
+  variant?: "filled" | "underlined";
   round?: boolean;
   disabled?: boolean;
   onBlur?: (e: Event) => void;

@@ -2,11 +2,10 @@
 
 .input_variant_filled {
   background-color: $color-light-gray;
-  border-bottom: none;
 
   &:focus,
   &:focus-visible {
     outline: none;
-    border: 1px solid $color-primary;
+    border-color: $color-primary;
   }
 }
