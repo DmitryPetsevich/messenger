@@ -1,0 +1,6 @@
+@use "styles/variables" as *;
+
+.chat-feed__name {
+  font-weight: 500;
+  color: $color-black;
+}

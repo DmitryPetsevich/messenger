@@ -1,0 +1,31 @@
+<section class="chat-feed">
+  {{#if name}}
+    <header class="chat-feed__header">
+      {{{Avatar size="small" src=avatar}}}
+      <span class="chat-feed__name">{{name}}</span>
+    </header>
+    <div class="chat-feed__messages">
+      {{#each messages}}
+        {{{Message
+          text=this.text
+          time=this.time
+          isOwn=this.isOwn
+          isRead=this.isRead
+        }}}
+      {{/each}}
+    </div>
+    <form class="chat-feed__input-area">
+      {{{TextField
+        name="message"
+        placeholder="Сообщение"
+        fullWidth=true
+        round=true
+        variant="filled"
+        onBlur=onBlur
+        onFocus=onFocus
+      }}}
+    </form>
+  {{else}}
+    <p class="chat-feed__empty">Выберите чат, чтобы отправить сообщение</p>
+  {{/if}}
+</section>
