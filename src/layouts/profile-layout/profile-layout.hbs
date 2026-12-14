@@ -11,7 +11,7 @@
     </div>
   {{/if}}
   {{#if title}}<h1 class="profile-layout__title">{{title}}</h1>{{/if}}
-  <form class="profile-layout__settings">
+  <form class="profile-layout__settings" novalidate>
     <div class="profile-layout__fields">
       {{#each settings}}
         {{{TextField
@@ -23,7 +23,6 @@
           disabled=this.disabled
           error=this.error
           onBlur=this.onBlur
-          onFocus=this.onFocus
           variant=this.variant
           inline=this.inline
         }}}

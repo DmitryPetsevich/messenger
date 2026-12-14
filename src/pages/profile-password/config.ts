@@ -25,8 +25,8 @@ export const PROFILE_PASSWORD_SETTINGS: TextFieldProps[] = [
     inline: true,
   },
   {
-    id: "confirmPassword",
-    name: "confirmPassword",
+    id: "passwordRepeat",
+    name: "password_repeat",
     label: "Повторите новый пароль",
     type: "password",
     inline: true,

@@ -51,7 +51,7 @@ export const PROFILE_SETTINGS_FIELDS: TextFieldProps[] = [
     name: "phone",
     label: "Телефон",
     type: "tel",
-    value: "+375 29 111 11 11",
+    value: "+375291111111",
     inline: true,
   },
 ];
