@@ -13,8 +13,8 @@ export type ChatFeedProps = {
   avatar?: string;
   name?: string;
   messages: MessageProps[];
+  messageError?: string;
   onBlur?: (e: Event) => void;
-  onFocus?: (e: Event) => void;
   onSendMessage?: (message: string) => void;
 };
 
@@ -28,15 +28,9 @@ export class ChatFeed extends Component<ChatFeedProps> {
       e.preventDefault();
       const form = e.target as HTMLFormElement;
       const formData = new FormData(form);
-      const message = String(formData.get("message") || "").trim();
+      const message = String(formData.get("message") || "");
 
-      console.log("Message submit:", { message });
-
-      if (message && this.props.onSendMessage) {
-        this.props.onSendMessage(message);
-      }
-
-      form.reset();
+      this.props.onSendMessage?.(message);
     },
   };
 }

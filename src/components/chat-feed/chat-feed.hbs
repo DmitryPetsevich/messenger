@@ -14,15 +14,15 @@
         }}}
       {{/each}}
     </div>
-    <form class="chat-feed__input-area">
+    <form class="chat-feed__input-area" novalidate>
       {{{TextField
         name="message"
         placeholder="Сообщение"
         fullWidth=true
         round=true
         variant="filled"
+        error=messageError
         onBlur=onBlur
-        onFocus=onFocus
       }}}
     </form>
   {{else}}
