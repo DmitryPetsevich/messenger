@@ -1,0 +1,11 @@
+@use "styles/variables" as *;
+
+.input_variant_filled {
+  background-color: $color-light-gray;
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    border-color: $color-primary;
+  }
+}

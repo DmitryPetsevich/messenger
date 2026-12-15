@@ -1,17 +1,24 @@
 <ul class="chat-list">
   {{#each chats}}
-    <li class="chat-list__item{{#if active}} chat-list_item-active{{/if}}">
+    <li
+      class="chat-list__item{{#if this.active}} chat-list_item-active{{/if}}"
+      data-chat-id="{{this.id}}"
+    >
       <div class="chat-list__item-avatar">
-        {{>avatar size="small" src=avatar }}
+        {{{ Avatar size="small" src=this.avatar }}}
       </div>
       <div class="chat-list__item-info">
         <div class="chat-list__item-header">
-          <span class="chat-list__item-name">{{name}}</span>
-          <span class="chat-list__item-datetime">{{datetime}}</span>
+          <span class="chat-list__item-name">{{this.name}}</span>
+          <span class="chat-list__item-datetime">{{this.datetime}}</span>
         </div>
         <div class="chat-list__item-body">
-          <span class="chat-list__item-last-message">{{message}}</span>
-          <span class="chat-list__item-unread-count">{{#if unreadCount}}{{>badge}}{{/if}}</span>
+          <span class="chat-list__item-last-message">{{this.message}}</span>
+          <span class="chat-list__item-unread-count">
+            {{#if this.unreadCount}}
+              {{{ Badge unreadCount=this.unreadCount }}}
+            {{/if}}
+          </span>
         </div>
       </div>
     </li>

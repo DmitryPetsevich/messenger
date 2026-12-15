@@ -2,6 +2,8 @@ import Handlebars from "handlebars";
 
 import { formatBadgeCount } from "./formatBadgeCount";
 
-export const registerHelpers = () => {
+const registerHelpers = () => {
   Handlebars.registerHelper("formatBadgeCount", formatBadgeCount);
 };
+
+export default registerHelpers;

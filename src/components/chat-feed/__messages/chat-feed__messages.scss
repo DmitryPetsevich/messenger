@@ -1,0 +1,17 @@
+@use "styles/mixins" as *;
+@use "styles/variables" as *;
+
+.chat-feed__messages {
+  @include flex-column;
+  @include scrollbar;
+
+  flex-grow: 1;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid $color-light-gray;
+  overflow-y: auto;
+
+  & > .message:first-child {
+    margin-top: auto;
+  }
+}
