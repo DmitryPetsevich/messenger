@@ -1,6 +1,6 @@
-import Component from "../../core/Component";
-import type { TextFieldProps } from "../text-field";
-import type { ButtonProps } from "../button";
+import Component from "@/core/Component";
+import type { TextFieldProps } from "@/components/text-field";
+import type { ButtonProps } from "@/components/button";
 import template from "./form.hbs?raw";
 
 import "./form.scss";

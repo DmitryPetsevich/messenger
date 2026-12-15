@@ -1,4 +1,4 @@
-import Component from "../../core/Component";
+import Component from "@/core/Component";
 import template from "./chat-list.hbs?raw";
 
 import "./chat-list.scss";

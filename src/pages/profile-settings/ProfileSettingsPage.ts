@@ -1,14 +1,14 @@
-import Component from "../../core/Component";
-import type { ProfileLayoutProps } from "../../layouts/profile-layout";
+import Component from "@/core/Component";
+import type { ProfileLayoutProps } from "@/layouts/profile-layout";
+import type { FieldName } from "@/utils/validator";
+import type { UserController } from "@/controllers/UserController";
+import type { FormView } from "@/controllers/types";
+import template from "./profile-settings.hbs?raw";
 import {
   PROFILE_SETTINGS_ACTIONS,
   PROFILE_SETTINGS_AVATAR,
   PROFILE_SETTINGS_FIELDS,
 } from "./config";
-import template from "./profile-settings.hbs?raw";
-import type { FieldName } from "../../utils/validator";
-import type { UserController } from "../../controllers/UserController";
-import type { FormView } from "../../controllers/types";
 
 export class ProfileSettingsPage
   extends Component<ProfileLayoutProps>

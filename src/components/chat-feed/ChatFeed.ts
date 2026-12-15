@@ -1,5 +1,5 @@
-import Component from "../../core/Component";
-import type { MessageProps } from "../message";
+import Component from "@/core/Component";
+import type { MessageProps } from "@/components/message";
 import template from "./chat-feed.hbs?raw";
 
 import "./chat-feed.scss";

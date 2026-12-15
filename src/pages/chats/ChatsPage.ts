@@ -1,8 +1,8 @@
-import Component from "../../core/Component";
-import { INITIAL_CHATS, type ChatWithMessages } from "./config";
+import Component from "@/core/Component";
+import type { ChatsView } from "@/controllers/types";
+import type { ChatsController } from "@/controllers/ChatsController";
 import template from "./chats.hbs?raw";
-import type { ChatsController } from "../../controllers/ChatsController";
-import type { ChatsView } from "../../controllers/types";
+import { INITIAL_CHATS, type ChatWithMessages } from "./config";
 
 import "./chats.scss";
 import "./__search/chats__search.scss";

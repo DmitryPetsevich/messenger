@@ -1,10 +1,10 @@
-import Component from "../../core/Component";
-import type { AuthLayoutProps } from "../../layouts/auth-layout";
+import Component from "@/core/Component";
+import type { AuthLayoutProps } from "@/layouts/auth-layout";
+import type { FieldName } from "@/utils/validator";
+import type { AuthController } from "@/controllers/AuthController";
+import type { FormView } from "@/controllers/types";
 import template from "./sign-up.hbs?raw";
 import { SIGN_UP_ACTIONS, SIGN_UP_FIELDS } from "./config";
-import type { FieldName } from "../../utils/validator";
-import type { AuthController } from "../../controllers/AuthController";
-import type { FormView } from "../../controllers/types";
 
 export class SignUpPage extends Component<AuthLayoutProps> implements FormView {
   static componentName = "SignUpPage";

@@ -1,5 +1,5 @@
-import type { ChatsModel } from "../models/ChatsModel";
-import type { ChatsView } from "./types";
+import type { ChatsView } from "@/controllers/types";
+import type { ChatsModel } from "@/models/ChatsModel";
 
 export class ChatsController {
   private model: ChatsModel;

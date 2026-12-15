@@ -1,5 +1,5 @@
-import Component from "../../core/Component";
-import type { ErrorLayoutProps } from "../../layouts/error-layout";
+import Component from "@/core/Component";
+import type { ErrorLayoutProps } from "@/layouts/error-layout";
 import template from "./server-error.hbs?raw";
 
 export class ServerErrorPage extends Component<ErrorLayoutProps> {

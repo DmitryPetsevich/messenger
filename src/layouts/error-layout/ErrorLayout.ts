@@ -1,4 +1,4 @@
-import Component from "../../core/Component";
+import Component from "@/core/Component";
 import template from "./error-layout.hbs?raw";
 
 import "./error-layout.scss";

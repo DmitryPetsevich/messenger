@@ -1,4 +1,4 @@
-import Component from "../../core/Component";
+import Component from "@/core/Component";
 import template from "./message.hbs?raw";
 
 import "./message.scss";

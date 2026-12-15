@@ -1,6 +1,6 @@
-import type { AuthModel } from "../models/AuthModel";
+import type { AuthModel } from "@/models/AuthModel";
+import type { FieldName } from "@/utils/validator";
 import type { FormView } from "./types";
-import type { FieldName } from "../utils/validator";
 
 export class AuthController {
   private model: AuthModel;

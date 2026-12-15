@@ -1,5 +1,5 @@
-import { INITIAL_CHATS, type ChatWithMessages } from "../pages/chats/config";
-import { Validator } from "../utils/validator";
+import { INITIAL_CHATS, type ChatWithMessages } from "@/pages/chats/config";
+import { Validator } from "@/utils/validator";
 
 export class ChatsModel {
   private chats: ChatWithMessages[] = [...INITIAL_CHATS];

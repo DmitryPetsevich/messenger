@@ -1,5 +1,5 @@
-import type { ChatWithMessages } from "../pages/chats/config";
-import type { FieldName } from "../utils/validator";
+import type { ChatWithMessages } from "@/pages/chats/config";
+import type { FieldName } from "@/utils/validator";
 
 export interface FormView {
   setFieldError(name: FieldName, error: string, value: string): void;

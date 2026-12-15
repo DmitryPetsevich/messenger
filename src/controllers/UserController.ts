@@ -1,6 +1,6 @@
-import type { UserModel } from "../models/UserModel";
-import type { FormView } from "./types";
-import type { FieldName } from "../utils/validator";
+import type { UserModel } from "@/models/UserModel";
+import type { FormView } from "@/controllers/types";
+import type { FieldName } from "@/utils/validator";
 
 export class UserController {
   private model: UserModel;

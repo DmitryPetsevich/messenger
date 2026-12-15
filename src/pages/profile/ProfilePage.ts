@@ -1,5 +1,5 @@
-import Component from "../../core/Component";
-import type { ProfileLayoutProps } from "../../layouts/profile-layout";
+import Component from "@/core/Component";
+import type { ProfileLayoutProps } from "@/layouts/profile-layout";
 import template from "./profile.hbs?raw";
 import { PROFILE_ACTIONS, PROFILE_AVATAR, PROFILE_SETTINGS } from "./config";
 

@@ -1,7 +1,8 @@
-import Component from "../../core/Component";
-import type { AvatarProps } from "../../components/avatar";
-import type { TextFieldProps } from "../../components/text-field";
-import type { ButtonProps } from "../../components/button";
+import Component from "@/core/Component";
+import type { AvatarProps } from "@/components/avatar";
+import type { TextFieldProps } from "@/components/text-field";
+import type { ButtonProps } from "@/components/button";
+
 import template from "./profile-layout.hbs?raw";
 
 import "./profile-layout.scss";

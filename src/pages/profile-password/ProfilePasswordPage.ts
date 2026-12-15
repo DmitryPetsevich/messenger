@@ -1,14 +1,14 @@
-import Component from "../../core/Component";
-import type { ProfileLayoutProps } from "../../layouts/profile-layout";
+import Component from "@/core/Component";
+import type { ProfileLayoutProps } from "@/layouts/profile-layout";
+import type { FieldName } from "@/utils/validator";
+import type { UserController } from "@/controllers/UserController";
+import type { FormView } from "@/controllers/types";
+import template from "./profile-password.hbs?raw";
 import {
   PROFILE_PASSWORD_ACTIONS,
   PROFILE_PASSWORD_AVATAR,
   PROFILE_PASSWORD_SETTINGS,
 } from "./config";
-import template from "./profile-password.hbs?raw";
-import type { FieldName } from "../../utils/validator";
-import type { UserController } from "../../controllers/UserController";
-import type { FormView } from "../../controllers/types";
 
 export class ProfilePasswordPage
   extends Component<ProfileLayoutProps>

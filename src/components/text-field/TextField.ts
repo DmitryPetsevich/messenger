@@ -1,5 +1,5 @@
-import Component from "../../core/Component";
-import type { InputProps } from "../input";
+import Component from "@/core/Component";
+import type { InputProps } from "@/components/input";
 import template from "./text-field.hbs?raw";
 
 import "./text-field.scss";

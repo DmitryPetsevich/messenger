@@ -1,4 +1,4 @@
-import { Validator, type FieldName } from "../utils/validator";
+import { Validator, type FieldName } from "@/utils/validator";
 
 export class UserModel {
   public validateField(name: FieldName, value: string): string {
