@@ -2,6 +2,7 @@
 
 .form__actions {
   @include flex-column;
+
   gap: 0.25rem;
   margin-top: auto;
 }

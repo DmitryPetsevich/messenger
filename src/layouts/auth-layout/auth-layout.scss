@@ -3,6 +3,7 @@
 .auth-layout {
   @include flex-column;
   @include flex-center;
+
   min-height: 100vh;
   box-sizing: border-box;
 }

@@ -2,9 +2,10 @@
 
 .profile-layout__settings {
   @include flex-column;
+
   width: 100%;
   max-width: 480px;
   min-height: 50vh;
   padding: 3rem 1.5rem;
-  background-color: #ffffff;
+  background-color: #fff;
 }

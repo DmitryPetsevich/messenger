@@ -1,5 +1,8 @@
 <main class="auth-layout">
-  {{#with formConfig}}
-    {{>form }}
-  {{/with}}
+  {{{Form
+    title=formConfig.title
+    fields=formConfig.fields
+    actions=formConfig.actions
+    onSubmit=formConfig.onSubmit
+  }}}
 </main>

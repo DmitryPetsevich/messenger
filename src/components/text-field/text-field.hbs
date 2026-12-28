@@ -1,15 +1,21 @@
 <div class="text-field{{#if fullWidth}} text-field_full-width{{/if}}">
-  {{#if label}}
-    <label class="text-field__label" {{#if id}}for="{{id}}"{{/if}}>{{label}}</label>
-  {{/if}}
-  <input 
-    class="text-field__input{{#if variant}} text-field_variant_{{variant}}{{/if}}{{#if round}} text-field_round{{/if}}"
-    {{#if id}}id="{{id}}"{{/if}}
-    {{#if name}}name="{{name}}"{{/if}}
-    placeholder="{{#if placeholder}}{{placeholder}}{{else}}Ввод{{/if}}"
-    type="{{#if type}}{{type}}{{else}}text{{/if}}"
-    {{#if value}}value="{{value}}"{{/if}}
-  />
+  <div class="text-field__control{{#if inline}} text-field_inline{{/if}}">
+    {{#if label}}
+      <label class="text-field__label" {{#if id}}for="{{id}}"{{/if}}>{{label}}</label>
+    {{/if}}
+    {{{ Input
+      id=id
+      name=name
+      placeholder=placeholder
+      type=type
+      value=value
+      variant=variant
+      round=round
+      onBlur=onBlur
+      onFocus=onFocus
+      disabled=disabled
+    }}}
+  </div>
   {{#if error}}
     <span class="text-field__error">{{error}}</span>
   {{/if}}

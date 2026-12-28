@@ -1,0 +1,8 @@
+@use "styles/variables" as *;
+
+.message_own {
+  align-self: flex-end;
+  border-top-left-radius: 0.75rem;
+  border-bottom-right-radius: 0;
+  background-color: $color-light-blue;
+}

@@ -1,0 +1,23 @@
+@use "styles/variables" as *;
+
+.text-field_inline {
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid $color-light-gray;
+  gap: 0.5rem;
+
+  .text-field__label {
+    color: $color-black;
+    flex-shrink: 0;
+    font-size: 0.85rem;
+  }
+
+  .input {
+    text-align: right;
+    font-size: 0.85rem;
+  }
+
+  &:focus-within {
+    border-bottom: 1px solid $color-primary;
+  }
+}

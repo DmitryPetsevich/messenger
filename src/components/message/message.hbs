@@ -1,0 +1,11 @@
+<div class="message{{#if isOwn}} message_own{{/if}}">
+  {{#if text}}
+    <p class="message__text">{{text}}</p>
+  {{/if}}
+  <div class="message__meta">
+    {{#if isOwn}}
+      <span class="message__status{{#if isRead}} message__status_read{{/if}}"></span>
+    {{/if}}
+    <time class="message__time">{{time}}</time>
+  </div>
+</div>

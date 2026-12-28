@@ -3,6 +3,7 @@
 
 .chat-list__item-last-message {
   @include truncate;
+
   font-size: 0.85rem;
   color: $color-gray;
 }

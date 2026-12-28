@@ -1,0 +1,6 @@
+@use "styles/variables" as *;
+
+.message__time {
+  color: $color-gray;
+  font-size: 0.75rem;
+}

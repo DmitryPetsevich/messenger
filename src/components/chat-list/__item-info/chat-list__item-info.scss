@@ -2,6 +2,7 @@
 
 .chat-list__item-info {
   @include flex-column;
+
   flex-grow: 1;
   gap: 0.25rem;
   min-width: 0;

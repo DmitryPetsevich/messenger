@@ -1,0 +1,11 @@
+@use "styles/variables" as *;
+
+.input_variant_underlined {
+  border-bottom: 1px solid $color-gray;
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    border-bottom: 1px solid $color-primary;
+  }
+}
